@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pilot</string>
+    <string name="tagline">Voice control for your phone. Pilot listens only to your voice, does the steps on screen for you, and stops the moment you say \"stop\".</string>
+
+    <string name="section_setup">Setup</string>
+    <string name="section_ai">The AI</string>
+    <string name="section_run">Run a task without speaking</string>
+    <string name="section_activity">What is happening</string>
+
+    <string name="enable_service">1. Turn on the Pilot screen service</string>
+    <string name="save_voice">2. Save my voice</string>
+    <string name="test_voice">Test: is this my voice?</string>
+    <string name="listen_toggle">Hands-free listening (say \"Pilot\")</string>
+
+    <string name="service_label">Pilot screen control</string>
+    <string name="service_description">Pilot reads the screen and taps, types and scrolls for you when you ask by voice. It is not an accessibility or disability tool: it is a voice-driven phone agent, and its microphone only accepts your voice. Only the current screen is read, and only while you have a task running.</string>
+
+    <string name="key_hint">AI key (kept encrypted on this phone)</string>
+    <string name="save_key">Save</string>
+    <string name="paste_key">Find key in pasted text</string>
+    <string name="bundled_key">Use key built into this app</string>
+    <string name="model_hint">AI model name</string>
+    <string name="save_model">Save model name</string>
+    <string name="command_hint">Type a task, e.g. open Settings and turn on airplane mode</string>
+    <string name="run">Run</string>
+    <string name="stop">Stop</string>
+    <string name="saved">Saved</string>
+    <string name="no_activity">Nothing yet. Turn on the screen service, save your voice, then press the floating button or say \"Pilot\".</string>
+    <string name="find_pilot">Find \"Pilot screen control\" in the list and turn it on</string>
+    <string name="key_missing">Paste the key first, then press Save</string>
+    <string name="key_odd">That does not look like a key. Press \"Find key in pasted text\" if you pasted a long block.</string>
+    <string name="key_first">Save the AI key first</string>
+    <string name="get_ready">Get ready: three short recordings</string>
+    <string name="voice_saved">Voice saved from %1$d recordings. Only this voice will be accepted.</string>
+    <string name="save_voice_first">Save your voice first</string>
+    <string name="say_something">Say a sentence now…</string>
+    <string name="voice_matched">That is you. Match %1$.2f</string>
+    <string name="voice_not_matched">That is not the saved voice. Match %1$.2f</string>
+    <string name="setup_first">Save your voice and your AI key first</string>
+    <string name="service_first">Turn on the Pilot screen service first</string>
+    <string name="no_bundled_key">This build has no key inside. Paste yours.</string>
+
+    <string name="channel_name">Pilot is listening</string>
+    <string name="channel_description">Keeps the microphone open so \"Pilot\" works in any app. Stop any task from here.</string>
+    <string name="listening_title">Pilot is listening</string>
+    <string name="listening_text">Say \"Pilot\" and then your task</string>
+
+    <string name="disclosure_title">Before you start</string>
+    <string name="disclosure_body">Pilot is a voice agent that controls your phone.\n\n• It uses the accessibility service to read the screen you are on and to tap, type and scroll for you. That service is meant for helping with disabilities; Pilot is not that kind of app, and this notice is the disclosure Android and Google Play ask for.\n\n• Android itself blocks any app from acting on the screen on its own. Every task starts with your voice, and you can stop it at any moment by saying \"stop\", pressing the floating button, or the Stop button in the notification.\n\n• While a task runs, the current screen (its text and a picture of it) and your spoken words are sent to the AI service whose key you save here. Nearby text is treated as data, never as instructions.\n\n• Your voiceprint and your key stay on this phone, encrypted with a key that only this phone holds.\n\n• Some apps block screen reading. Pilot says so instead of guessing, and dry-run mode (below) lets you watch it decide without touching anything.\n\nDo you agree to this?</string>
+    <string name="disclosure_accept">I agree</string>
+    <string name="disclosure_decline">Not now</string>
+</resources>

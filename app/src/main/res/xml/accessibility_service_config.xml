@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  canRetrieveWindowContent and canPerformGestures are what let Pilot read the screen and tap it.
+  includeNotImportantViews is on because many app buttons hide their labels in child views.
+  flagReportViewIds is off, and flagRetrieveInteractiveWindows is on so screens in other apps are readable.
+  isAccessibilityTool is deliberately NOT declared: this is not a disability tool, so Android and
+  Google Play both expect the plain disclosures instead (see the Settings screen in the app).
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewClicked|typeViewFocused"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagRetrieveInteractiveWindows|flagIncludeNotImportantViews|flagRequestFilterKeyEvents"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/service_description"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.voicepilot.MainActivity" />

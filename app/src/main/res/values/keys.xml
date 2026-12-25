@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The CI build writes its own values/keys.xml version of this file when the repository has a
+  GEMINI_API_KEY secret. Left empty here, so a checkout without the secret still builds and asks
+  the user to paste a key instead.
+-->
+<resources>
+    <string name="gemini_api_key" translatable="false"></string>
+</resources>
