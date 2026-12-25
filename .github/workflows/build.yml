@@ -23,17 +23,6 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Add the AI key if the repository has one
-        if: ${{ secrets.GEMINI_API_KEY != '' }}
-        run: |
-          mkdir -p app/src/main/res/values
-          cat > app/src/main/res/values/keys.xml <<'EOF'
-          <?xml version="1.0" encoding="utf-8"?>
-          <resources>
-              <string name="gemini_api_key" translatable="false">${{ secrets.GEMINI_API_KEY }}</string>
-          </resources>
-          EOF
-
       - name: Download and verify the offline voice library
         run: gradle fetchSherpa --no-daemon
 
