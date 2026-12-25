@@ -1,0 +1,3 @@
+This folder is the complete Pilot project: an Android app that controls a phone by voice and
+accepts only its owner's voice. Read README.md to build it, and LIMITATIONS.md to know what has
+and has not been verified.
